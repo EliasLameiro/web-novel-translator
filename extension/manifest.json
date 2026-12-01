@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Enviar a Traductor de novelas",
+  "version": "0.1.0",
+  "description": "Envía el capítulo que estás leyendo a tu aplicación local de traducción.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["http://localhost/*", "http://127.0.0.1/*"],
+  "optional_host_permissions": ["http://*/*"],
+  "action": {
+    "default_title": "Enviar capítulo a la app",
+    "default_popup": "popup.html"
+  }
+}

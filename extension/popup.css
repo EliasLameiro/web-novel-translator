@@ -1,0 +1,147 @@
+:root {
+  --bg: #ffffff;
+  --surface: #f2f2ef;
+  --border: #d0d0ca;
+  --text: #1f2125;
+  --muted: #666b75;
+  --accent: #2859c5;
+  --accent-text: #ffffff;
+  --danger: #b3261e;
+  --ok: #1d7a44;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1f2229;
+    --surface: #15171c;
+    --border: #343843;
+    --text: #e4e6eb;
+    --muted: #9aa0ad;
+    --accent: #6d9eff;
+    --accent-text: #0d1320;
+    --danger: #f08080;
+    --ok: #6ccb8f;
+    color-scheme: dark;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 340px;
+  margin: 0;
+  padding: 12px;
+  background: var(--bg);
+  color: var(--text);
+  font: 14px/1.4 system-ui, "Segoe UI", sans-serif;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+form[hidden],
+[hidden] {
+  display: none !important;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 3px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+label.check {
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+}
+
+input:not([type="checkbox"]),
+select {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+}
+
+button,
+.button {
+  display: block;
+  padding: 7px 12px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+}
+
+.primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+.hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+blockquote {
+  max-height: 96px;
+  margin: 0;
+  padding: 6px 8px;
+  overflow-y: auto;
+  border-left: 3px solid var(--border);
+  background: var(--surface);
+  font-size: 12px;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.message {
+  margin: 0 0 10px;
+  overflow-wrap: anywhere;
+}
+
+.message.error {
+  color: var(--danger);
+}
+
+.message.ok {
+  color: var(--ok);
+}
+
+details {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+details .row {
+  margin-top: 6px;
+}

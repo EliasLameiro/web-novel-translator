@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <p id="message" class="message" hidden></p>
+
+    <form id="capture" hidden>
+      <label>
+        Novela
+        <select id="work"></select>
+      </label>
+      <label id="new-work-row">
+        Título de la nueva novela
+        <input id="work-title" />
+      </label>
+      <div id="languages" class="row">
+        <label>
+          Idioma original
+          <select id="source-lang">
+            <option value="auto">Detectar</option>
+            <option value="ko">Coreano</option>
+            <option value="zh">Chino</option>
+            <option value="ja">Japonés</option>
+            <option value="en">Inglés</option>
+          </select>
+        </label>
+        <label>
+          Traducir a
+          <select id="target-lang">
+            <option value="es">Español</option>
+            <option value="en">Inglés</option>
+          </select>
+        </label>
+      </div>
+      <label>
+        Título del capítulo
+        <input id="chapter-title" required maxlength="500" />
+      </label>
+      <p class="hint">
+        <span id="stats"></span>
+        Si no ha cogido el texto correcto, selecciónalo en la página y vuelve a abrir esto.
+      </p>
+      <blockquote id="preview"></blockquote>
+      <label class="check"><input id="translate" type="checkbox" checked /> Traducir ahora</label>
+      <button id="send" class="primary">Enviar capítulo</button>
+    </form>
+
+    <a id="open-reader" class="button primary" target="_blank" hidden>Leer en la app</a>
+
+    <details id="settings">
+      <summary>Dirección de la app</summary>
+      <div class="row">
+        <input id="app-url" aria-label="Dirección de la app" />
+        <button id="save-url" type="button">Guardar</button>
+      </div>
+    </details>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
