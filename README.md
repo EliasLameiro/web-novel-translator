@@ -1,7 +1,10 @@
 # Novel Translator
 
-<!-- Write here what the app is for and how it was made. -->
+A web novel translator built with Claude, to test my Python skills and meet a personal need.
 
+It translates with an AI model running on Ollama, to get the most faithful, high-quality translations of long chapters. A glossary fixes recurring mistakes in how terms are translated, both in existing and future chapters.
+
+Many websites block automated access, so there's also a browser extension that takes the chapter you're reading in your own browser and sends it to the app to be translated.
 
 
 ## Getting started
